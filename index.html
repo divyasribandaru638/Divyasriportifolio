@@ -1,0 +1,450 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Student Portfolio</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+scroll-behavior:smooth;
+}
+
+body{
+background:#0b1020;
+color:white;
+overflow-x:hidden;
+}
+
+body::before{
+content:'';
+position:fixed;
+width:100%;
+height:100%;
+background:
+radial-gradient(circle at top left,#00d4ff22,transparent),
+radial-gradient(circle at bottom right,#7b2cff33,transparent);
+z-index:-1;
+}
+
+nav{
+position:fixed;
+top:0;
+width:100%;
+padding:15px 8%;
+display:flex;
+justify-content:space-between;
+background:rgba(255,255,255,.05);
+backdrop-filter:blur(10px);
+z-index:1000;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+margin-left:20px;
+}
+
+section{
+padding:100px 8%;
+}
+
+.glass{
+background:rgba(255,255,255,.08);
+backdrop-filter:blur(15px);
+border:1px solid rgba(255,255,255,.15);
+border-radius:20px;
+padding:25px;
+}
+
+.hero{
+min-height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+text-align:center;
+}
+
+.hero img{
+width:170px;
+height:170px;
+border-radius:50%;
+border:4px solid #00d4ff;
+object-fit:cover;
+}
+
+.hero h1{
+font-size:3rem;
+margin-top:15px;
+}
+
+.typing{
+color:#00d4ff;
+font-weight:600;
+height:40px;
+}
+
+.btn{
+display:inline-block;
+margin:10px;
+padding:12px 24px;
+border-radius:30px;
+background:linear-gradient(45deg,#00d4ff,#7b2cff);
+text-decoration:none;
+color:white;
+}
+
+.grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:20px;
+}
+
+.card{
+transition:.3s;
+}
+
+.card:hover{
+transform:translateY(-10px);
+box-shadow:0 0 25px rgba(0,212,255,.4);
+}
+
+.skill{
+margin-bottom:15px;
+}
+
+.bar{
+height:10px;
+background:#222;
+border-radius:20px;
+overflow:hidden;
+}
+
+.bar span{
+display:block;
+height:100%;
+background:linear-gradient(90deg,#00d4ff,#7b2cff);
+}
+
+.timeline{
+border-left:3px solid #00d4ff;
+padding-left:20px;
+}
+
+footer{
+padding:30px;
+text-align:center;
+}
+
+.whatsapp{
+position:fixed;
+bottom:20px;
+right:20px;
+width:60px;
+height:60px;
+background:#25D366;
+border-radius:50%;
+display:flex;
+justify-content:center;
+align-items:center;
+font-size:28px;
+color:white;
+text-decoration:none;
+}
+
+@media(max-width:768px){
+.hero h1{
+font-size:2rem;
+}
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+<h3>Portfolio</h3>
+<div>
+<a href="#about">About</a>
+<a href="#education">Education</a>
+<a href="#skills">Skills</a>
+<a href="#projects">Projects</a>
+<a href="#contact">Contact</a>
+</div>
+</nav>
+
+<section class="hero">
+<div class="glass">
+<img src="profile.jpg" alt="Profile">
+<h1>Your Name</h1>
+<div class="typing"></div>
+<a href="#" class="btn">Resume</a>
+<a href="#contact" class="btn">Contact Me</a>
+</div>
+</section>
+
+<section id="about">
+<div class="glass">
+<h2>About Me</h2>
+<p>
+Aspiring Software Engineer passionate about AI,
+Cloud Computing, Networking and Full Stack Development.
+Seeking opportunities for internships and campus placements.
+</p>
+</div>
+</section>
+
+<section id="education">
+<h2>Education</h2>
+<div class="timeline glass">
+<h3>B.Tech Computer Science</h3>
+<p>XYZ Engineering College</p>
+<p>2023 - 2027</p>
+<p>CGPA: 8.8</p>
+</div>
+</section>
+
+<section id="skills">
+<h2>Skills</h2>
+
+<div class="glass">
+
+<div class="skill">
+HTML
+<div class="bar"><span style="width:95%"></span></div>
+</div>
+
+<div class="skill">
+CSS
+<div class="bar"><span style="width:90%"></span></div>
+</div>
+
+<div class="skill">
+JavaScript
+<div class="bar"><span style="width:85%"></span></div>
+</div>
+
+<div class="skill">
+Python
+<div class="bar"><span style="width:88%"></span></div>
+</div>
+
+<div class="skill">
+Java
+<div class="bar"><span style="width:80%"></span></div>
+</div>
+
+<div class="skill">
+Networking
+<div class="bar"><span style="width:75%"></span></div>
+</div>
+
+<div class="skill">
+Cloud Computing
+<div class="bar"><span style="width:78%"></span></div>
+</div>
+
+<div class="skill">
+Artificial Intelligence
+<div class="bar"><span style="width:82%"></span></div>
+</div>
+
+</div>
+</section>
+
+<section id="projects">
+<h2>Projects</h2>
+
+<div class="grid">
+
+<div class="glass card">
+<h3>AI Chatbot</h3>
+<p>HTML, CSS, JS, Python</p>
+<p>Intelligent chatbot project.</p>
+<a class="btn">GitHub</a>
+</div>
+
+<div class="glass card">
+<h3>Cloud Storage App</h3>
+<p>AWS, Firebase</p>
+<p>Cloud based file storage solution.</p>
+<a class="btn">Live Demo</a>
+</div>
+
+<div class="glass card">
+<h3>Portfolio Website</h3>
+<p>HTML CSS JS</p>
+<p>Responsive portfolio website.</p>
+<a class="btn">GitHub</a>
+</div>
+
+</div>
+</section>
+
+<section>
+<h2>Certifications</h2>
+
+<div class="grid">
+<div class="glass">Cisco Certifications</div>
+<div class="glass">AI Certifications</div>
+<div class="glass">Cloud Certifications</div>
+<div class="glass">Programming Certifications</div>
+</div>
+
+</section>
+
+<section>
+<h2>Achievements</h2>
+<div class="glass">
+<ul>
+<li>Hackathons</li>
+<li>Coding Competitions</li>
+<li>Workshops</li>
+<li>Technical Events</li>
+</ul>
+</div>
+</section>
+
+<section>
+<h2>Internship Experience</h2>
+
+<div class="glass">
+<h3>ABC Technologies</h3>
+<p>Software Intern</p>
+<p>June 2025 - Aug 2025</p>
+<p>Worked on Full Stack Development and APIs.</p>
+</div>
+
+</section>
+
+<section>
+<h2>Coding Profiles</h2>
+
+<div class="grid">
+
+<div class="glass card">
+<i class="fab fa-github fa-2x"></i>
+<h3>GitHub</h3>
+</div>
+
+<div class="glass card">
+<i class="fab fa-linkedin fa-2x"></i>
+<h3>LinkedIn</h3>
+</div>
+
+<div class="glass card">
+<h3>LeetCode</h3>
+</div>
+
+<div class="glass card">
+<h3>HackerRank</h3>
+</div>
+
+<div class="glass card">
+<h3>CodeChef</h3>
+</div>
+
+</div>
+
+</section>
+
+<section id="contact">
+
+<h2>Contact</h2>
+
+<div class="glass">
+
+<input type="text" placeholder="Name" style="width:100%;padding:10px;margin:10px 0;border-radius:10px;border:none;">
+<input type="email" placeholder="Email" style="width:100%;padding:10px;margin:10px 0;border-radius:10px;border:none;">
+<textarea placeholder="Message" style="width:100%;height:120px;padding:10px;border-radius:10px;border:none;"></textarea>
+
+<br><br>
+
+<a class="btn">Send Message</a>
+
+<p>Email: yourmail@gmail.com</p>
+<p>Mobile: +91 XXXXX XXXXX</p>
+<p>Address: Your City, India</p>
+
+</div>
+
+</section>
+
+<footer>
+© 2026 Student Portfolio
+</footer>
+
+<a href="#" class="whatsapp">
+<i class="fab fa-whatsapp"></i>
+</a>
+
+<script>
+
+const roles=[
+"Aspiring Software Engineer",
+"AI Enthusiast",
+"Cloud Learner",
+"Full Stack Developer"
+];
+
+let role=0;
+let char=0;
+let deleting=false;
+
+const typing=document.querySelector('.typing');
+
+function typeEffect(){
+
+let text=roles[role];
+
+typing.innerHTML=text.substring(0,char);
+
+if(!deleting){
+char++;
+if(char>text.length){
+deleting=true;
+setTimeout(typeEffect,1000);
+return;
+}
+}
+else{
+char--;
+if(char===0){
+deleting=false;
+role=(role+1)%roles.length;
+}
+}
+
+setTimeout(typeEffect,deleting?60:120);
+
+}
+
+typeEffect();
+
+const observer=new IntersectionObserver(entries=>{
+entries.forEach(entry=>{
+if(entry.isIntersecting){
+entry.target.style.opacity=1;
+entry.target.style.transform='translateY(0)';
+}
+});
+});
+
+document.querySelectorAll('.glass').forEach(el=>{
+el.style.opacity=0;
+el.style.transform='translateY(50px)';
+el.style.transition='1s';
+observer.observe(el);
+});
+
+</script>
+
+</body>
+</html>
